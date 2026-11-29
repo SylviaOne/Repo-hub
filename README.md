@@ -1,1 +1,1 @@
-## Why did the chicken get a penalty? For fowl play.
+## Why did the kid cross the playground? To get to the other slide.
