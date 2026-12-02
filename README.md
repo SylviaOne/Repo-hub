@@ -1,1 +1,1 @@
-## Did you hear about the cheese who saved the world? It was Legend-dairy!
+## Did you know you should always take an extra pair of pants golfing? Just in case you get a hole in one.
