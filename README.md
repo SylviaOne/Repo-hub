@@ -1,1 +1,1 @@
-## Never take advice from electrons. They are always negative.
+## Mountains aren't just funny, they are hill areas
