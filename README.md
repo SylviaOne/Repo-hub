@@ -1,1 +1,1 @@
-## Did you hear the one about the guy with the broken hearing aid? Neither did he.
+## How do you tell the difference between a crocodile and an alligator? You will see one later and one in a while.
