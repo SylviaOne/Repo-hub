@@ -1,1 +1,1 @@
-## I wear a stethoscope so that in a medical emergency I can teach people a valuable lesson about assumptions.
+## Did you hear the one about the guy with the broken hearing aid? Neither did he.
