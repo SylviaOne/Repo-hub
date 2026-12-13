@@ -1,1 +1,1 @@
-## Why do fish live in salt water? Because pepper makes them sneeze!
+## What do you call an alligator in a vest? An in-vest-igator!
