@@ -1,1 +1,1 @@
-## A magician was driving down the street and then he turned into a driveway.
+## I had a dream that I was a muffler last night. I woke up exhausted!
