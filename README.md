@@ -1,1 +1,1 @@
-## I was wondering why the frisbee was getting bigger, then it hit me.
+## I couldn't figure out how the seat belt worked. Then it just clicked.
