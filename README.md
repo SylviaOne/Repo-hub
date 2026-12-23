@@ -1,1 +1,1 @@
-## Why did the teddy bear say “no” to dessert? Because she was stuffed.
+## I’ve got this disease where I can’t stop making airport puns. The doctor says it terminal.
