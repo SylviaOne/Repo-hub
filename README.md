@@ -1,1 +1,2 @@
-## I’ve got this disease where I can’t stop making airport puns. The doctor says it terminal.
+## What's large, grey, and doesn't matter?
+## An irrelephant.
