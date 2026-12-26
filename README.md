@@ -1,1 +1,1 @@
-## Did you hear the one about the guy with the broken hearing aid? Neither did he.
+## In the news a courtroom artist was arrested today, I'm not surprised, he always seemed sketchy.
