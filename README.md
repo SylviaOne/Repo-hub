@@ -1,1 +1,1 @@
-## Someone asked me to name two structures that hold water. I said "Well dam"
+## Did you hear the one about the guy with the broken hearing aid? Neither did he.
