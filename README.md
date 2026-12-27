@@ -1,1 +1,1 @@
-## Leather is great for sneaking around because it's made of hide.
+## What’s E.T. short for? He’s only got little legs.
