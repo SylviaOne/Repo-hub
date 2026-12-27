@@ -1,1 +1,3 @@
-## What’s E.T. short for? He’s only got little legs.
+## Why do pumpkins sit on people’s porches?
+## 
+## They have no hands to knock on the door.
