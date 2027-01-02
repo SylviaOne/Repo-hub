@@ -1,1 +1,1 @@
-## Why did the cowboy have a weiner dog? Somebody told him to get a long little doggy.
+## If you want a job in the moisturizer industry, the best advice I can give is to apply daily.
